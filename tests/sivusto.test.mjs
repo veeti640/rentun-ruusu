@@ -145,6 +145,6 @@ test("jokaisen sivun alatunniste kertoo sivujen tekijän", () => {
   for (const f of PAGES) {
     const bottom = page(f).match(/<div class="footer-bottom">([\s\S]*?)<\/div>/);
     assert.ok(bottom, `${f}: footer-bottom puuttuu`);
-    assert.match(bottom[1], /<a href="https:\/\/veetihurskainen\.com\/fi\/">Veeti Hurskainen<\/a>/, f);
+    assert.match(bottom[1], /<a href="https:\/\/novanord\.eu\/fi\/">Nova nord<\/a>/, f);
   }
 });
